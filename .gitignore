@@ -200,6 +200,7 @@ cython_debug/
 .abstra/
 
 # Visual Studio Code
+.vscode/
 #   Visual Studio Code specific template is maintained in a separate VisualStudioCode.gitignore that
 #   can be found at https://github.com/github/gitignore/blob/main/Global/VisualStudioCode.gitignore
 #   and can be added to the global gitignore or merged into this file. However, if you prefer, you
@@ -213,6 +214,15 @@ tempCodeRunnerFile.py
 
 # PyPI configuration file
 .pypirc
+
+# Local media and generated annotation datasets
+.DS_Store
+*.mp4
+*.mov
+*.avi
+*.annotations.json
+annotations*.json
+exports/
 
 # Marimo
 marimo/_static/
